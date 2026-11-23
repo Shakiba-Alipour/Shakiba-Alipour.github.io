@@ -165,7 +165,7 @@ export default function Navbar({ activeSection }: NavbarProps) {
         >
           {/* Three lines that animate to an X when open */}
           <span
-            className={`block h-0.5 w-6 bg-current transition-transform duration-300
+            className={`block h-0.5 w-6 bg-current transition-transform duration-300 mt-4
               ${isMobileMenuOpen ? "translate-y-2 rotate-45" : ""}`}
           />
           <span

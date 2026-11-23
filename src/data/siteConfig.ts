@@ -13,6 +13,6 @@ export const siteConfig = {
   portfolio: "https://shakiba.dev",
   linkedin: "https://www.linkedin.com/in/shakiba-alipour/",
   github: "https://github.com/Shakiba-Alipour",
-  cvPath: "/",
+  cvPath: "https://cv.shakiba.dev",
   profileImagePath: "",
 };
