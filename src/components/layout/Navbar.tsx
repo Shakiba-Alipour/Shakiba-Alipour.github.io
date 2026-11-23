@@ -44,9 +44,9 @@ function NavItem({ href, label, isActive, onClick }: NavItemProps) {
       ? "text-primary-700 after:scale-x-100"
       : "text-text-secondary after:scale-x-0 hover:text-primary-700 hover:after:scale-x-100"
   }
-  after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full
-  after:origin-left after:bg-primary-700 after:transition-transform
-  after:duration-200`}
+  md:after:absolute md:after:bottom-0 md:after:left-0 md:after:h-0.5 md:after:w-full
+  md:after:origin-left md:after:bg-primary-700 md:after:transition-transform
+  md:after:duration-200`}
     >
       {label}
     </a>
@@ -198,6 +198,13 @@ export default function Navbar({ activeSection }: NavbarProps) {
               onClick={handleNavClick}
             />
           ))}
+        </div>
+
+        <div className="mb-4 h-px bg-border max-w-6xl mx-auto px-6" />
+
+        <div className="max-w-6xl mx-auto px-6 flex flex-row gap-4 w-full justify-between">
+          <DownloadResumeButton styles="!flex justify-start" />
+          <SocialAccounts />
         </div>
       </div>
     </header>
