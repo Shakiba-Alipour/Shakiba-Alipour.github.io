@@ -5,7 +5,7 @@ export default function Footer() {
         <p className="text-sm text-text-secondary">
           Built with love ❤️ and too much chai ☕
         </p>
-        <p className="mt-2 text-xs text-text-muted">© 2026 Shakiba Alipour</p>
+        <p className="mt-2 text-xs text-text-muted">© 2027 Shakiba Alipour</p>
       </div>
     </footer>
   );
