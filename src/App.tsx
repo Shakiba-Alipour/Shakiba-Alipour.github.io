@@ -42,7 +42,7 @@ function App() {
   return (
     <>
       <Navbar activeSection={activeSection} />
-      <main className="flex flex-col lg:px-50 md:px-20 items-stretch">
+      <main className="flex flex-col xl:px-50 lg:px-20 md:px-2 items-stretch">
         {/* Sections go here — each needs an id matching its nav link */}
         <section id="hero">
           <Hero />

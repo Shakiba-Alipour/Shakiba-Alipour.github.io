@@ -8,13 +8,13 @@ import CompanyIdentity from "../../ui/CompanyIdentity";
 
 export default function Experience() {
   return (
-    <div className="max-w-6xl w-full mx-auto px-36 bg-surface py-24">
+    <div className="max-w-6xl w-full mx-auto  xl:px-36 lg:px-20 md:px-10 bg-surface py-24">
       <SectionTitle
         tag="Experience"
         title="Where I've worked and what I've built"
       />
 
-      <div >
+      <div>
         {/* ---- Professional Experience ---- */}
         <div>
           <SectionDivider title="Professional Experience" />

@@ -5,7 +5,7 @@ import TimelineItem from "../ui/TimelineItem";
 
 export default function Education() {
   return (
-    <div className="w-full mx-auto max-w-6xl px-36 bg-surface py-24">
+    <div className="w-full mx-auto max-w-6xl xl:px-36 lg:px-20 md:px-10 bg-surface py-24">
       <SectionTitle tag="Education" title="Where I've learned and grown" />
 
       <div className="w-full">
