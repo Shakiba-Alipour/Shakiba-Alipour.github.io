@@ -11,8 +11,8 @@ export default function Skills() {
 
   return (
     <section id="skills" className="w-full py-24 sm:py-32">
-      <div className="w-full max-w-6xl px-6">
-        <SectionTitle tag={"skills"} title="Technologies I work with" />
+      <div className="w-full mx-auto max-w-6xl px-6">
+        <SectionTitle tag={"skills"} title="Technologies I've worked with" />
 
         <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-[220px_minmax(0,1fr)]">
           {/* Categories */}
@@ -38,7 +38,7 @@ export default function Skills() {
           </nav>
 
           {/* Skills Panel */}
-          <div className="w-max min-w-0 max-w-full overflow-hidden rounded-2xl border border-border bg-surface-50 p-6 sm:p-8">
+          <div className="w-full min-w-0 max-w-full overflow-hidden rounded-2xl border border-border bg-surface-50 p-6 sm:p-8">
             {activeGroup?.subcategories && (
               <div className="w-full min-w-0 space-y-8">
                 {activeGroup.subcategories.map((subcategory) => (

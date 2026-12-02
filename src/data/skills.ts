@@ -41,7 +41,7 @@ export const skillGroups: SkillGroup[] = [
         name: "AI & Automation",
         skills: [
           { name: "Prompt Engineering" },
-          { name: "n8n Workflow Automation" },
+          { name: "N8N" },
           { name: "AI-assisted Development" },
         ],
       },
