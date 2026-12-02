@@ -7,7 +7,7 @@ export const siteConfig = {
   subtitle: "Computer Engineer · Tech Enthusiast",
   tagline:
     "From self-taught curiosity to production code — I'm an engineer by degree, a developer by practice, and a leader by choice.",
-  email: "",
+  email: "hello@shakiba.dev",
   phone: "",
   location: "Mashhad, Iran",
   portfolio: "https://shakiba.dev",

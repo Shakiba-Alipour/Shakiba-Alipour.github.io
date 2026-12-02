@@ -12,6 +12,7 @@ import { navLinks } from "../../data/navigation";
 import Logo from "../../assets/logos/Logo.svg";
 import { siteConfig } from "../../data/siteConfig";
 import SocialAccounts from "../ui/SocialAccounts";
+import { ArrowUpRight } from "lucide-react";
 
 /* ------------------------------------------------------------
 Types
@@ -65,23 +66,7 @@ function DownloadResumeButton({ styles = "" }) {
         hover:text-primary-700 ${styles}`}
     >
       <span>My CV</span>
-
-      <svg
-        stroke="currentColor"
-        fill="currentColor"
-        strokeWidth="0"
-        viewBox="0 0 20 20"
-        aria-hidden="true"
-        height="1em"
-        width="1em"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <path
-          fillRule="evenodd"
-          d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z"
-          clipRule="evenodd"
-        />
-      </svg>
+      <ArrowUpRight className="h-6 w-6" />
     </a>
   );
 }
