@@ -27,7 +27,6 @@ export const skillGroups: SkillGroup[] = [
           { name: "C" },
           { name: "Data Structures & Algorithms" },
           { name: "Compiler Design" },
-          { name: "Automata Theory" },
           { name: "Operating Systems" },
           { name: "Software Testing" },
         ],
