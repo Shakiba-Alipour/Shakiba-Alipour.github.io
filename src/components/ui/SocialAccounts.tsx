@@ -36,22 +36,18 @@ export default function SocialAccounts({
             <span className={isContact ? "flex items-center gap-5" : ""}>
               <Icon
                 className={
-                  isContact
-                    ? "lg:h-8 lg:w-8 md:h-4 md:w-4 shrink-0"
-                    : undefined
+                  isContact ? "lg:h-5 lg:w-5 md:h-3 md:w-3 shrink-0" : undefined
                 }
               />
 
               {isContact && (
-                <span className="text-xl font-medium sm:text-2xl">
+                <span className="text-lg font-medium sm:text-xl">
                   {account.label}
                 </span>
               )}
             </span>
 
-            {isContact && (
-              <ArrowUpRight className="h-6 w-6" />
-            )}
+            {isContact && <ArrowUpRight className="h-4 w-4" />}
           </a>
         );
       })}
