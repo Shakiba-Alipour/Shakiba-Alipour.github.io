@@ -81,7 +81,7 @@ export interface Education {
   location: string;
   duration: string;
   startDate: string;
-  endDate: string;
+  endDate?: string;
   gpa?: string;
   thesis?: {
     title: string;

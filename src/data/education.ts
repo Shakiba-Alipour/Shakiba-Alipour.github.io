@@ -1,11 +1,22 @@
 import type { Education, Certificate } from "../types";
+import politoLogo from "../assets/logos/Polito.svg";
+import fumLogo from "../assets/logos/FUM.png";
 
 export const educationHistory: Education[] = [
   {
+    id: "msc",
+    degree: "MSc — Computer Engineering",
+    institution: "Politecnico di Torino",
+    location: "Turin, ITALY",
+    duration: "Sep 2026 - Present",
+    startDate: "2026-09",
+    logo: politoLogo,
+  },
+  {
     id: "bsc",
-    degree: "Bachelor of Science — Computer Engineering",
-    institution: "Ferdowsi University of Mashhad (FUM)",
-    location: "Mashhad, Iran",
+    degree: "BSc — Computer Engineering",
+    institution: "Ferdowsi University",
+    location: "Mashhad, IRAN",
     duration: "Sep 2018 – Sep 2023",
     startDate: "2018-09",
     endDate: "2023-09",
@@ -27,7 +38,7 @@ export const educationHistory: Education[] = [
       "Information Retrieval",
       "Operating Systems",
     ],
-    logo: "",
+    logo: fumLogo,
   },
 ];
 

@@ -8,6 +8,7 @@ import Projects from "./components/sections/projects/Projects";
 import Skills from "./components/sections/Skills";
 import Contact from "./components/sections/Contact";
 import Footer from "./components/layout/Footer";
+import Education from "./components/sections/Education";
 
 function App() {
   const [activeSection, setActiveSection] = useState("hero");
@@ -41,7 +42,7 @@ function App() {
   return (
     <>
       <Navbar activeSection={activeSection} />
-      <main className="flex flex-col items-center justify-center">
+      <main className="flex flex-col lg:px-50 md:px-20 items-stretch">
         {/* Sections go here — each needs an id matching its nav link */}
         <section id="hero">
           <Hero />
@@ -54,6 +55,9 @@ function App() {
         </section>
         <section id="projects">
           <Projects />
+        </section>
+        <section id="education">
+          <Education />
         </section>
         <section id="skills">
           <Skills />
