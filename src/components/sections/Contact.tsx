@@ -2,7 +2,10 @@ import SectionTitle from "../ui/SectionTitle";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 sm:py-32 mx-auto max-w-6xl px-6">
+    <section
+      id="contact"
+      className="py-24 sm:py-32 mx-auto w-full max-w-6xl px-6"
+    >
       <SectionTitle tag={"contact"} title={"Let's build something together."} />
       <div className="max-w-3xl">
         <p className="mt-6 max-w-2xl text-lg leading-8 text-text-secondary">
